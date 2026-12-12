@@ -1,0 +1,58 @@
+{
+  "generated_at_utc": "2026-12-12T14:04:02.684191+00:00",
+  "total_opportunities": 83,
+  "countries_count": 38,
+  "zero_gpa_count": 54,
+  "free_to_apply_count": 79,
+  "no_ielts_count": 50,
+  "egypt_eligible_count": 76,
+  "degree_and_olympiad_count": 64,
+  "online_http_200_count": 80,
+  "by_region": {
+    "Americas": 9,
+    "Asia": 10,
+    "Europe": 41,
+    "Global": 5,
+    "MENA & Gulf": 7,
+    "Oceania": 1,
+    "Russia & CIS": 10
+  },
+  "by_track": {
+    "bachelor_degree": 20,
+    "exam_olympiad": 8,
+    "graduate_scholarship": 30,
+    "leadership_fellowship": 7,
+    "phd_research": 6,
+    "startup_competition": 4,
+    "youth_mobility": 8
+  },
+  "by_level": {
+    "bachelor": 41,
+    "master": 50,
+    "phd": 38,
+    "postdoc": 4,
+    "professional": 8,
+    "youth": 16
+  },
+  "by_field": {
+    "all_majors": 53,
+    "business_startups": 10,
+    "cs_ai": 11,
+    "medicine_health": 11,
+    "sciences": 15,
+    "youth_leadership": 17
+  },
+  "by_funding": {
+    "fully_funded": 56,
+    "grant": 9,
+    "tuition_and_stipend": 18
+  },
+  "by_urgency": {
+    "closed_or_inactive": 5,
+    "open": 24,
+    "rolling": 16,
+    "seasonal": 30,
+    "soon_30d": 6,
+    "urgent_7d": 2
+  }
+}
